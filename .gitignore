@@ -1,0 +1,22 @@
+# Compiled output
+*.exe
+*.o
+*.out
+
+# macOS / archive leftovers
+.DS_Store
+__MACOSX/
+._*
+Icon_
+
+# Over GitHub's 100 MB per-file limit
+dat7578440.csv
+
+# Course PDFs: kept locally, not published (possible copyright)
+*.pdf
+
+# Copyrighted book text used as lab input: kept locally only
+LOTR.txt
+
+# Real student names and IDs: kept locally only
+bitsians.csv

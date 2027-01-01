@@ -1,0 +1,4 @@
+This file contain some words
+which I want to extract to the file currently I am working on.
+Rahul, 123 '\0'
+Mohit, 3244

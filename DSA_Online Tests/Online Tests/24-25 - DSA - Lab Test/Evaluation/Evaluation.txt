@@ -1,0 +1,32 @@
+#define MAX_NAME 50
+#define MAX_BITS_ID 13
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+typedef struct Student {
+    char BITS_ID[MAX_BITS_ID];  // 13-character BITS_ID
+    char name[MAX_NAME];
+    float CGPA;
+} Student;
+
+/* Marking Scheme:
+   If reading is happening in batches of 30, then 20M.
+   If reading is happening not in batches of 30, 10M.
+*/   
+Student* read_students(int *count) {
+  
+    
+
+}
+
+void display_students(Student *students, int count) {
+    for (int i = 0; i < count; i++) {
+        printf("%s %s %.2f\n", students[i].BITS_ID, students[i].name, students[i].CGPA);
+    }
+}
+
+void main()
+{
+ 
+}
